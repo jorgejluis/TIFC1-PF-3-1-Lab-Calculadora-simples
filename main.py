@@ -1,9 +1,9 @@
 print("=== CALCULADORA ===")
 print("1 - Adição" + "\n2 - Subtração" + "\n3 - Multiplicação" + "\n4 - Divisão")
 
-continuar = "s"
+continuar = "s" # declarando a variavel verdadeira para usar no segundo bloco como esse valor
 
-while continuar == "s":
+while continuar == "s": # declarando condicao de repeticao com o ciclo inteiro dentro
 
 	
 	operacao = int(input("Qual operação você quer realizar: "))
@@ -34,6 +34,10 @@ while continuar == "s":
 	else:
 		print("Operação inválida.")
 
+#saber se o usuario quer continuar se sim vai rodar o while novamente 
 	continuar = input("Deseja fazer outra operação (s/n): ")
 
-print("Calculadora encerrada.")
+print("Calculadora encerrada.") #como ele está fora do while, só vai ser impresso quando usar n
+
+
+
